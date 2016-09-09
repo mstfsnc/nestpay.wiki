@@ -1,5 +1,3 @@
-# Satış İşlemi
-
 Satış işlemi _(Auth)_ ödemeyi doğrudan mağazanıza geçirir. Ön otorizasyondan farklı olarak satışı tamamlamak için tekrardan bir istek yollamazsınız.
 
 Satış için **purchase** metodunu kullanın. Kredi kartı bilgileri, mağaza numarası, 3d güvenlik şifresi gibi verileri tanımladıktan sonra purchase metodunu çalıştırıp yönlendirmesini sağlayın. Yönlendirme (form-post) işlemini _$response->redirect()_ metodu ile yapabilirsiniz. _returnUrl_ ya da _failUrl_ sayfasına yanıtı döner. Yanıtı okumak için **completePurchase** metodunu kullanın. _$response->isSuccessful()_ metodu işlemin başarılı olup olmadığını kontrol eder.
