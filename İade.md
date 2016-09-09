@@ -1,5 +1,3 @@
-# İade
-
 İade işlemi _(Refund)_ gerçekleşen bir satışı aynı gün ya da daha sonra tutarın belirli bir kısmını veya tamamını karta geri gönderir. İade işlemi, iptal işlemi gibi ödeme tutarını karta hemen yansıtmayabilir. Bu konuda çok bilgim yok, sanırım kazanılan puanların iadesi, merkez bankası prosedürleri vs. gibi sebeplerden dolayı karta yansıması gecikebilir.
 
 İade için **refund** metodunu kullanın, parametre olarak sadece sipariş numarasını (orderId) yollamanız yeterli.
