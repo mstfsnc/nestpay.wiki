@@ -1,5 +1,3 @@
-# Ön Otorizasyon İşlemi
-
 Ön otorizasyon işlemi _(PreAuth)_ ödeme tutarını bloke eder. Ödemeyi mağazanıza almanız için ön otorizasyonu kapatmanız _(Capture)_ gerekir. 10 gün içinde ön otorizasyonu kapatmazsanız bloke kalkar. Bloke edilen tutarı kart sahibi bloke kalkana kadar ya da otorizasyon kapanana kadar kullanamaz.
 
 Ön otorizasyonu açmak için **authorize** metodunu kullanın. Kredi kartı bilgileri, mağaza numarası, 3d güvenlik şifresi gibi verileri tanımladıktan sonra authorize metodunu çalıştırıp yönlendirmesini sağlayın. Yönlendirme (form-post) işlemini _$response->redirect()_ metodu ile yapabilirsiniz. _returnUrl_ ya da _failUrl_ sayfasına yanıtı döner. Yanıtı okumak için **completeAuthorize** metodunu kullanın. _$response->isSuccessful()_ metodu işlemin başarılı olup olmadığını kontrol eder.
