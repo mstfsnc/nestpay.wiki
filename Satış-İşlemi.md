@@ -74,7 +74,7 @@ try {
     $response = $gateway->completePurchase()->send();
     
     if ($response->isSuccessful()) {
-        // işlem başarılı
+        // satış gerçekleşti
     } else {
         // işlem gerçkelşemedi
         echo $response->getMessage();
