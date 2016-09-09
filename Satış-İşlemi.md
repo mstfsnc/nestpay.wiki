@@ -76,7 +76,7 @@ try {
     if ($response->isSuccessful()) {
         // satış gerçekleşti
     } else {
-        // işlem gerçkelşemedi
+        // satış başarısız
         echo $response->getMessage();
     }
 
