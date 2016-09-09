@@ -1,5 +1,3 @@
-# İptal
-
 İptal işlemi _(Void)_ gerçekleşen bir satışı gün sonu gelmeden tutarın tamamını karta geri gönderir. Satış işleminden sonraki günlerde iptal isteği başarısız döner.
 
 İptal için **void** metodunu kullanın, parametre olarak sadece sipariş numarasını (orderId) yollamanız yeterli.
