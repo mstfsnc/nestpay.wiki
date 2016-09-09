@@ -33,7 +33,7 @@ try {
         'amount'        => 19.80,
         'currency'      => 949, //TRY
         'installment'   => 1,
-        'orderid'       => 'S-' . time(),
+        'orderid'       => 'S-1234567',
         'returnUrl'     => 'http://localhost:8000/return.php',
         'cancelUrl'     => 'http://localhost:8000/return.php',
         'card'          => $card,
