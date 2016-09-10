@@ -17,7 +17,7 @@ $gateway->setPassword('ISBANK071');
 
 try {
 
-    // Void (iptal)
+    // Refund (İade)
     $options = ['orderid' => 'S-1234567'];
     $response = $gateway->refund($options)->send();
 
