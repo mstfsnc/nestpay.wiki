@@ -7,7 +7,7 @@ ya da
 ```json
 {
     "require": {
-        "mstfsnc/nestpay": "~0.0.1"
+        "mstfsnc/nestpay": "~0.0.2"
     }
 }
 ```
