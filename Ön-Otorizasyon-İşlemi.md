@@ -12,10 +12,10 @@ _$response->getMessage()_ metodu ile eğer hata varsa mesajı okuyabilirsiniz.
 use Omnipay\Omnipay;
 
 $gateway = Omnipay::create('Nestpay');
-$gateway->setBank('test');
-$gateway->setClientId('700655000200');
-$gateway->setStoreKey('TRPS1234');
-$gateway->setFirmName('Test Firması');
+$gateway->setBank('#BankName'); // test ortamı için 'test'
+$gateway->setClientId('#ClientId');
+$gateway->setStoreKey('#StoreKey');
+$gateway->setFirmName('#FirmName');
 
 $card = [
     'number'        => '4508034508034509',
@@ -31,7 +31,7 @@ try {
 
     $options = [
         'amount'        => 19.80,
-        'currency'      => 949, //TRY
+        'currency'      => 'TRY',
         'installment'   => 1,
         'orderid'       => 'S-1234567',
         'returnUrl'     => 'http://localhost:8000/return.php',
@@ -62,11 +62,11 @@ try {
 use Omnipay\Omnipay;
 
 $gateway = Omnipay::create('Nestpay');
-$gateway->setBank('test');
-$gateway->setClientId('700655000200');
-$gateway->setStoreKey('TRPS1234');
-$gateway->setUsername('mavican');
-$gateway->setPassword('ISBANK071');
+$gateway->setBank('#BankName');
+$gateway->setClientId('#ClientId');
+$gateway->setStoreKey('#StoreKey');
+$gateway->setUsername('#ApiUserUsername');
+$gateway->setPassword('#ApiUserPassword');
 
 try {
 
@@ -93,11 +93,11 @@ try {
 use Omnipay\Omnipay;
 
 $gateway = Omnipay::create('Nestpay');
-$gateway->setBank('test');
-$gateway->setClientId('700655000200');
-$gateway->setStoreKey('TRPS1234');
-$gateway->setUsername('mavican');
-$gateway->setPassword('ISBANK071');
+$gateway->setBank('#BankName');
+$gateway->setClientId('#ClientId');
+$gateway->setStoreKey('#StoreKey');
+$gateway->setUsername('#ApiUserUsername');
+$gateway->setPassword('#ApiUserPassword');
 
 try {
 
