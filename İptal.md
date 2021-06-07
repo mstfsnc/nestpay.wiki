@@ -9,11 +9,11 @@
 use Omnipay\Omnipay;
 
 $gateway = Omnipay::create('Nestpay');
-$gateway->setBank('test');
-$gateway->setClientId('700655000200');
-$gateway->setStoreKey('TRPS1234');
-$gateway->setUsername('mavican');
-$gateway->setPassword('ISBANK071');
+$gateway->setBank('#BankName'); // test ortamı için 'test'
+$gateway->setClientId('#ClientId');
+$gateway->setStoreKey('#StoreKey');
+$gateway->setUsername('#ApiUserUsername');
+$gateway->setPassword('#ApiUserPassword');
 
 try {
 
