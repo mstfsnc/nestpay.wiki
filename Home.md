@@ -7,7 +7,7 @@ ya da
 ```json
 {
     "require": {
-        "mstfsnc/nestpay": "~0.0.2"
+        "mstfsnc/nestpay": "~1.0.0"
     }
 }
 ```
@@ -19,10 +19,10 @@ Wiki sayfalarında [nestpay işbankası](https://entegrasyon.asseco-see.com.tr/i
 use Omnipay\Omnipay;
 
 $gateway = Omnipay::create('Nestpay');
-$gateway->setBank('test');
-$gateway->setClientId('clientid');
-$gateway->setStoreKey('storekey');
-$gateway->setFirmName('firmadi');
+$gateway->setBank('#BankName'); // test ortamı için 'test'
+$gateway->setClientId('#ClientId');
+$gateway->setStoreKey('#StoreKey');
+$gateway->setFirmName('#FirmName');
 ```
 Artık gateway değişkenindeki örnek ile işlem yapabilirsiniz. Örnek kodları aşağıda sıraladım. **Eğer test ortamında (_setBank('test')_) wiki sayfalarındaki kullanıcı bilgileriyle hata alıyorsanız şifresi değişmiş olabilir. Test ortamındaki api kullanıcısı oluşturma gibi sayfalar herkese açık. Bu sayfalardan (örnek olarak [iş bankası için](https://entegrasyon.asseco-see.com.tr/isbank/report/user.login)) kendinize yeni bir kullanıcı oluşturmanızı öneririm.**
 
