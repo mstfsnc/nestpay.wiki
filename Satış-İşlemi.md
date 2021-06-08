@@ -32,8 +32,8 @@ try {
         'currency'      => 'TRY',
         'installment'   => 1,
         'orderid'       => 'S-1234567',
-        'returnUrl'     => 'http://localhost:8000/return.php',
-        'cancelUrl'     => 'http://localhost:8000/return.php',
+        'returnUrl'     => '#YourReturnUrl',
+        'cancelUrl'     => '#YourCancelUrl',
         'card'          => $card,
     ];
 
