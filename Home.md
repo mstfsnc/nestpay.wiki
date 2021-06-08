@@ -24,7 +24,7 @@ $gateway->setClientId('#ClientId');
 $gateway->setStoreKey('#StoreKey');
 $gateway->setFirmName('#FirmName');
 ```
-Artık gateway değişkenindeki örnek ile işlem yapabilirsiniz. Örnek kodları aşağıda sıraladım. **Eğer test ortamında (_setBank('test')_) wiki sayfalarındaki kullanıcı bilgileriyle hata alıyorsanız şifresi değişmiş olabilir. Test ortamındaki api kullanıcısı oluşturma gibi sayfalar herkese açık. Bu sayfalardan (örnek olarak [iş bankası için](https://entegrasyon.asseco-see.com.tr/isbank/report/user.login)) kendinize yeni bir kullanıcı oluşturmanızı öneririm.**
+Aşağıda örnek senaryolar üzerinden satış vs gibi bir işlemi nasıl başlayıp nasıl kapatacağınızın örnek kodlarını paylaştım. Bu sayfalardaki örnek kodları kullanabilirsiniz. İlgili örnek kodlarda # ile başlayan değerleri doldurup test edebilirsiniz.
 
  * [Satış](https://github.com/mstfsnc/nestpay/wiki/Sat%C4%B1%C5%9F-%C4%B0%C5%9Flemi)
  * [Ön otorizasyon](https://github.com/mstfsnc/nestpay/wiki/%C3%96n-Otorizasyon-%C4%B0%C5%9Flemi)
