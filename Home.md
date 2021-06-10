@@ -23,6 +23,13 @@ $gateway->setBank('#BankName'); // test ortamı için 'test'
 $gateway->setClientId('#ClientId');
 $gateway->setStoreKey('#StoreKey');
 $gateway->setFirmName('#FirmName');
+
+$gateway->setUsername('#Username'); // Canlı ortamda kullanılacaktır. Banka tarafından verilen pos kullanıcı adı.
+$gateway->setPassword('#Password'); // Canlı ortamda kullanılacaktır. Banka tarafından verilen pos şifresi.
+
+$gateway->setBillName('#BillName'); // Opsiyonel, banka panelinde fatura adında gözükecek
+$gateway->setDeliveryName('#Delivery'); // Opsiyonel, banka panelinde teslimat adında gözükecek
+
 ```
 Aşağıda örnek senaryolar üzerinden satış vs gibi bir işlemi nasıl başlayıp nasıl kapatacağınızın örnek kodlarını paylaştım. Bu sayfalardaki örnek kodları kullanabilirsiniz. İlgili örnek kodlarda # ile başlayan değerleri doldurup test edebilirsiniz.
 
